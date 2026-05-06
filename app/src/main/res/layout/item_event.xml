@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ét begivenhedskort i listen – indeholder navn, dato, kort beskrivelse og to knapper -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Begivenhedens navn -->
+    <TextView
+        android:id="@+id/tv_event_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Begivenhedsnavn"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Begivenhedens dato -->
+    <TextView
+        android:id="@+id/tv_event_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="01-01-2026"
+        android:textSize="13sp"
+        android:textColor="#888888"
+        android:paddingTop="2dp" />
+
+    <!-- Kort beskrivelse -->
+    <TextView
+        android:id="@+id/tv_event_short_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kort beskrivelse"
+        android:textSize="14sp"
+        android:paddingTop="4dp"
+        android:paddingBottom="10dp" />
+
+    <!-- Knapper: Detaljer og Tilmeld side om side -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Outlined knap til Detaljer -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_details"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/details_button"
+            android:layout_marginEnd="4dp" />
+
+        <!-- Filled knap til Tilmeld -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_register"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/register_button"
+            android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+    <!-- Streg mellem begivenheder -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

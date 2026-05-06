@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detaljeskærm for én begivenhed -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Begivenhedens navn -->
+    <TextView
+        android:id="@+id/tv_detail_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Begivenhedsnavn"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="6dp" />
+
+    <!-- Begivenhedens dato -->
+    <TextView
+        android:id="@+id/tv_detail_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="01-01-2026"
+        android:textSize="15sp"
+        android:textColor="#888888"
+        android:paddingBottom="16dp" />
+
+    <!-- Fuld beskrivelse -->
+    <TextView
+        android:id="@+id/tv_detail_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fuld beskrivelse"
+        android:textSize="16sp"
+        android:paddingBottom="16dp" />
+
+    <!-- Åbner foreningens hjemmeside i browseren -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_open_browser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/open_browser_button"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Vender tilbage til begivenhedslisten -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_back"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/back_button" />
+
+</LinearLayout>

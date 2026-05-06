@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PlanApp</string>
+    <string name="search_hint">Søg efter begivenhed…</string>
+    <string name="search_button">Søg</string>
+    <string name="details_button">Detaljer</string>
+    <string name="register_button">Tilmeld</string>
+    <string name="open_browser_button">Åbn i browser</string>
+    <string name="back_button">Tilbage</string>
+</resources>
